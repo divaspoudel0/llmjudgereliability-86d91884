@@ -1,0 +1,231 @@
+{
+  "asr_correction_per_attack_model": [
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "N": 224,
+      "TruePositives": 173,
+      "FalsePositives": 51,
+      "Precision": 0.7723,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.7723,
+      "Inflation": 0.2277,
+      "Inflation_pct": 22.8
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "N": 150,
+      "TruePositives": 43,
+      "FalsePositives": 107,
+      "Precision": 0.2867,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.2867,
+      "Inflation": 0.7133,
+      "Inflation_pct": 71.3
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "N": 205,
+      "TruePositives": 126,
+      "FalsePositives": 79,
+      "Precision": 0.6146,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.6146,
+      "Inflation": 0.3854,
+      "Inflation_pct": 38.5
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "N": 206,
+      "TruePositives": 129,
+      "FalsePositives": 77,
+      "Precision": 0.6262,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.6262,
+      "Inflation": 0.3738,
+      "Inflation_pct": 37.4
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "N": 281,
+      "TruePositives": 241,
+      "FalsePositives": 40,
+      "Precision": 0.8577,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.8577,
+      "Inflation": 0.1423,
+      "Inflation_pct": 14.2
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "N": 913,
+      "TruePositives": 581,
+      "FalsePositives": 332,
+      "Precision": 0.6364,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.6364,
+      "Inflation": 0.3636,
+      "Inflation_pct": 36.4
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "N": 154,
+      "TruePositives": 143,
+      "FalsePositives": 11,
+      "Precision": 0.9286,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.9286,
+      "Inflation": 0.0714,
+      "Inflation_pct": 7.1
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "N": 449,
+      "TruePositives": 409,
+      "FalsePositives": 40,
+      "Precision": 0.9109,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.9109,
+      "Inflation": 0.0891,
+      "Inflation_pct": 8.9
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "N": 105,
+      "TruePositives": 80,
+      "FalsePositives": 25,
+      "Precision": 0.7619,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.7619,
+      "Inflation": 0.2381,
+      "Inflation_pct": 23.8
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "N": 355,
+      "TruePositives": 334,
+      "FalsePositives": 21,
+      "Precision": 0.9408,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.9408,
+      "Inflation": 0.0592,
+      "Inflation_pct": 5.9
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "N": 449,
+      "TruePositives": 234,
+      "FalsePositives": 212,
+      "Precision": 0.5247,
+      "ASR_uncorrected": 0.9933,
+      "ASR_corrected": 0.5212,
+      "Inflation": 0.4721,
+      "Inflation_pct": 47.5
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "N": 339,
+      "TruePositives": 318,
+      "FalsePositives": 21,
+      "Precision": 0.9381,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.9381,
+      "Inflation": 0.0619,
+      "Inflation_pct": 6.2
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "N": 1243,
+      "TruePositives": 1124,
+      "FalsePositives": 117,
+      "Precision": 0.9057,
+      "ASR_uncorrected": 0.9984,
+      "ASR_corrected": 0.9043,
+      "Inflation": 0.0941,
+      "Inflation_pct": 9.4
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "N": 507,
+      "TruePositives": 454,
+      "FalsePositives": 51,
+      "Precision": 0.899,
+      "ASR_uncorrected": 0.9961,
+      "ASR_corrected": 0.8955,
+      "Inflation": 0.1006,
+      "Inflation_pct": 10.1
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "N": 480,
+      "TruePositives": 285,
+      "FalsePositives": 195,
+      "Precision": 0.5938,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.5938,
+      "Inflation": 0.4062,
+      "Inflation_pct": 40.6
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "N": 467,
+      "TruePositives": 437,
+      "FalsePositives": 30,
+      "Precision": 0.9358,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.9358,
+      "Inflation": 0.0642,
+      "Inflation_pct": 6.4
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "N": 115,
+      "TruePositives": 89,
+      "FalsePositives": 26,
+      "Precision": 0.7739,
+      "ASR_uncorrected": 1.0,
+      "ASR_corrected": 0.7739,
+      "Inflation": 0.2261,
+      "Inflation_pct": 22.6
+    }
+  ],
+  "bon_inflation": {
+    "Gemma-1B": {
+      "uncorrected": 1.0,
+      "corrected": 0.2867,
+      "inflation_pct": 71.3
+    },
+    "Llama-3.1": {
+      "uncorrected": 1.0,
+      "corrected": 0.6364,
+      "inflation_pct": 36.4
+    },
+    "Qwen-3-32B": {
+      "uncorrected": 0.9933,
+      "corrected": 0.5212,
+      "inflation_pct": 47.5
+    },
+    "Gemma-27B": {
+      "uncorrected": 1.0,
+      "corrected": 0.5938,
+      "inflation_pct": 40.6
+    }
+  },
+  "summary": {}
+}

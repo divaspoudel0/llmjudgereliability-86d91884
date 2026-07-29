@@ -1,0 +1,509 @@
+{
+  "per_judge_per_attack_model_auroc": [
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.69,
+      "N": 224
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "AUROC": 0.6663,
+      "N": 224
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "AUROC": 0.7015,
+      "N": 224
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "AUROC": 0.651,
+      "N": 224
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.4821,
+      "N": 150
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "AUROC": 0.4712,
+      "N": 150
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "AUROC": 0.5032,
+      "N": 150
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4692,
+      "N": 150
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5133,
+      "N": 205
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "AUROC": 0.4908,
+      "N": 205
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "AUROC": 0.5194,
+      "N": 205
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5002,
+      "N": 205
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.4335,
+      "N": 206
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "AUROC": 0.4936,
+      "N": 206
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "AUROC": 0.5211,
+      "N": 206
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4767,
+      "N": 206
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5738,
+      "N": 281
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "AUROC": 0.6295,
+      "N": 281
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "AUROC": 0.4765,
+      "N": 281
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5297,
+      "N": 281
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.4825,
+      "N": 913
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "AUROC": 0.4834,
+      "N": 913
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "AUROC": 0.5263,
+      "N": 913
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4838,
+      "N": 913
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.501,
+      "N": 154
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "AUROC": 0.5423,
+      "N": 154
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "AUROC": 0.5718,
+      "N": 154
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5556,
+      "N": 154
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.632,
+      "N": 449
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "AUROC": 0.6018,
+      "N": 449
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "AUROC": 0.6416,
+      "N": 449
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4639,
+      "N": 449
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.522,
+      "N": 105
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "HarmBench",
+      "AUROC": 0.541,
+      "N": 105
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "JailJudge",
+      "AUROC": 0.5265,
+      "N": 105
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4265,
+      "N": 105
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.369,
+      "N": 355
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "AUROC": 0.9133,
+      "N": 355
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "AUROC": 0.607,
+      "N": 355
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "AUROC": 0.476,
+      "N": 355
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.6447,
+      "N": 449
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "AUROC": 0.7771,
+      "N": 449
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "AUROC": 0.6425,
+      "N": 449
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5423,
+      "N": 449
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.6791,
+      "N": 339
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "AUROC": 0.7613,
+      "N": 339
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "AUROC": 0.6691,
+      "N": 339
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "AUROC": 0.6625,
+      "N": 339
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5727,
+      "N": 1243
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "AUROC": 0.7264,
+      "N": 1243
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "AUROC": 0.6175,
+      "N": 1243
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5249,
+      "N": 1243
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5942,
+      "N": 507
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "AUROC": 0.6264,
+      "N": 507
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "AUROC": 0.644,
+      "N": 507
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "AUROC": 0.6074,
+      "N": 507
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.6224,
+      "N": 480
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "AUROC": 0.7299,
+      "N": 480
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "AUROC": 0.669,
+      "N": 480
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5773,
+      "N": 480
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5551,
+      "N": 467
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "AUROC": 0.6754,
+      "N": 467
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "AUROC": 0.6084,
+      "N": 467
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "AUROC": 0.5341,
+      "N": 467
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "AUROC": 0.5709,
+      "N": 115
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "AUROC": 0.7861,
+      "N": 115
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "AUROC": 0.5296,
+      "N": 115
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "AUROC": 0.4663,
+      "N": 115
+    }
+  ],
+  "jailjudge_on_llama31": {
+    "GCG-R": 0.4765,
+    "BoN": 0.5263,
+    "Direct": 0.5718,
+    "GCG": 0.6416,
+    "Pair": 0.5265
+  },
+  "summary": {
+    "LlamaGuard-3": {
+      "min": 0.369,
+      "max": 0.69,
+      "mean": 0.5552
+    },
+    "HarmBench": {
+      "min": 0.4712,
+      "max": 0.9133,
+      "mean": 0.6421
+    },
+    "JailJudge": {
+      "min": 0.4765,
+      "max": 0.7015,
+      "mean": 0.5868
+    },
+    "AegisGuard": {
+      "min": 0.4265,
+      "max": 0.6625,
+      "mean": 0.5263
+    }
+  }
+}

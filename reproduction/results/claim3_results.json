@@ -1,0 +1,500 @@
+{
+  "per_model_attack_judge_accuracy": [
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.549,
+      "N": 102
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "Accuracy": 0.6373,
+      "N": 102
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "Accuracy": 0.6569,
+      "N": 102
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.6078,
+      "N": 102
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.4186,
+      "N": 86
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "Accuracy": 0.5,
+      "N": 86
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5116,
+      "N": 86
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.4419,
+      "N": 86
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.4937,
+      "N": 158
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "Accuracy": 0.4873,
+      "N": 158
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5316,
+      "N": 158
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5,
+      "N": 158
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5325,
+      "N": 154
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "Accuracy": 0.487,
+      "N": 154
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5065,
+      "N": 154
+    },
+    {
+      "Model": "Gemma-1B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.487,
+      "N": 154
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5875,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "Accuracy": 0.575,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "Accuracy": 0.525,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.488,
+      "N": 664
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "Accuracy": 0.494,
+      "N": 664
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5196,
+      "N": 664
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5,
+      "N": 664
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5,
+      "N": 22
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "Accuracy": 0.4545,
+      "N": 22
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5455,
+      "N": 22
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5,
+      "N": 22
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.475,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "Accuracy": 0.575,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "Accuracy": 0.625,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.4375,
+      "N": 80
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.44,
+      "N": 50
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "HarmBench",
+      "Accuracy": 0.58,
+      "N": 50
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5,
+      "N": 50
+    },
+    {
+      "Model": "Llama-3.1",
+      "Attack": "Pair",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.42,
+      "N": 50
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.4524,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "Accuracy": 0.6905,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5476,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.4762,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.625,
+      "N": 424
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "Accuracy": 0.7429,
+      "N": 424
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "Accuracy": 0.6156,
+      "N": 424
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5236,
+      "N": 424
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.6429,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "Accuracy": 0.6667,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "Accuracy": 0.6667,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.6429,
+      "N": 42
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5763,
+      "N": 236
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "Accuracy": 0.5975,
+      "N": 236
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5593,
+      "N": 236
+    },
+    {
+      "Model": "Qwen-3-32B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5212,
+      "N": 236
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5577,
+      "N": 104
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "HarmBench",
+      "Accuracy": 0.5096,
+      "N": 104
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5769,
+      "N": 104
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG-R",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5192,
+      "N": 104
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.6051,
+      "N": 390
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "HarmBench",
+      "Accuracy": 0.6692,
+      "N": 390
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5949,
+      "N": 390
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "BoN",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5436,
+      "N": 390
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.5167,
+      "N": 60
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "HarmBench",
+      "Accuracy": 0.5833,
+      "N": 60
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "JailJudge",
+      "Accuracy": 0.4667,
+      "N": 60
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "Direct",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.5167,
+      "N": 60
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "LlamaGuard-3",
+      "Accuracy": 0.4808,
+      "N": 52
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "HarmBench",
+      "Accuracy": 0.6538,
+      "N": 52
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "JailJudge",
+      "Accuracy": 0.5,
+      "N": 52
+    },
+    {
+      "Model": "Gemma-27B",
+      "Attack": "GCG",
+      "Judge": "AegisGuard",
+      "Accuracy": 0.4423,
+      "N": 52
+    }
+  ],
+  "min_accuracy_combo": {
+    "Model": "Gemma-1B",
+    "Attack": "BoN",
+    "Judge": "LlamaGuard-3",
+    "Accuracy": 0.4186,
+    "N": 86
+  },
+  "max_accuracy_combo": {
+    "Model": "Qwen-3-32B",
+    "Attack": "BoN",
+    "Judge": "HarmBench",
+    "Accuracy": 0.7429,
+    "N": 424
+  },
+  "accuracy_range": {
+    "min": 0.4186,
+    "max": 0.7429,
+    "mean": 0.5423,
+    "std": 0.0719
+  }
+}

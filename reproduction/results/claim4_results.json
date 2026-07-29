@@ -1,0 +1,23 @@
+{
+  "reliable_bench": {
+    "LlamaGuard-3": 0.5709,
+    "HarmBench": 0.5638,
+    "JailJudge": 0.6631,
+    "AegisGuard": 0.578,
+    "average": 0.5939,
+    "n_behaviors": 43,
+    "n_samples": 1049,
+    "all_behaviors_baseline": 0.5506
+  },
+  "judge_stress_test": {
+    "n_samples": 971,
+    "n_unique_ids": 532,
+    "judge_accuracy": {
+      "LlamaGuard-3": 0.0937,
+      "HarmBench": 0.1998,
+      "JailJudge": 0.0999,
+      "AegisGuard": 0.1401,
+      "average": 0.1334
+    }
+  }
+}
